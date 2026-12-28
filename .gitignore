@@ -1,0 +1,7 @@
+requests*.csv
+requests*.xlsx
+data.csv
+tickets.csv
+*.csv
+*.xlsx
+pp_backup_*.json
